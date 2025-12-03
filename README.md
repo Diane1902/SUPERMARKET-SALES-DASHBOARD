@@ -1,7 +1,7 @@
 📊 Project Title: Supermarket Sales Dashboard
-
-<img width="1103" height="613" alt="DASHBOARD OVERVIEW" src="https://github.com/user-attachments/assets/8e649382-9319-429e-b46b-9b5433e32ede" />
 Overview
+<img width="1103" height="613" alt="DASHBOARD OVERVIEW" src="https://github.com/user-attachments/assets/8e649382-9319-429e-b46b-9b5433e32ede" />
+
 This project features an interactive Excel dashboard designed to analyze key aspects of supermarket sales performance.
 The goal is to provide stakeholders with quick insights into:
 
